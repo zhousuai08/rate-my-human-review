@@ -30,3 +30,5 @@ Local run:
 ```
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts && cat out/entry.txt
 ```
+
+The final round runs 19:00–23:00 UTC on 2026-11-29; the judge reads the line alone.

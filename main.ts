@@ -6,6 +6,7 @@
 // The gate checks the output is UTF-8 text of 1 to 200 characters and not
 // only white space, so the line is written exactly as it stands in
 // entry.txt, with no trailing newline added.
+// Verified 2026-11-28: two runs write byte-identical output.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
